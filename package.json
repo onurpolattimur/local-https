@@ -1,0 +1,27 @@
+{
+  "name": "local-https",
+  "version": "1.0.0",
+  "description": "Serve local applications over HTTPS with custom domains",
+  "main": "index.js",
+  "bin": {
+    "local-https": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "https",
+    "local",
+    "development",
+    "ssl",
+    "proxy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "http-proxy": "^1.18.1",
+    "selfsigned": "^2.4.1",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  }
+}
